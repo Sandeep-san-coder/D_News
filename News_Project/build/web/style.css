@@ -1,0 +1,197 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 25-Dec-2025, 10:25:10 PM
+    Author     : hp
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0d47a1;
+    padding: 15px 20px;
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.search {
+    width: 40%;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+.auth a {
+    color: white;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.btn {
+    background: #ff5722;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1565c0;
+    padding: 10px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+}
+
+.navbar a.active,
+.navbar a:hover {
+    border-bottom: 2px solid #ffeb3b;
+}
+
+/* BREAKING NEWS */
+.breaking {
+    background: red;
+    color: white;
+    padding: 8px;
+    display: flex;
+    gap: 10px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.featured {
+    flex: 2;
+    background: white;
+    padding: 15px;
+}
+
+.featured img {
+    width: 100%;
+}
+
+.featured a {
+    color: #0d47a1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.top-stories {
+    flex: 1;
+    background: white;
+    padding: 15px;
+}
+
+.top-stories ul {
+    list-style: none;
+}
+
+.top-stories li {
+    margin-bottom: 10px;
+}
+
+/* LATEST NEWS */
+.latest {
+    padding: 20px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card span {
+    font-size: 12px;
+    color: gray;
+}
+
+/* TRENDING */
+.trending {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+}
+
+.trending ol li {
+    margin-bottom: 8px;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: #0d47a1;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.newsletter input {
+    padding: 8px;
+    width: 250px;
+}
+
+.newsletter button {
+    padding: 8px 15px;
+    background: #ff5722;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search {
+        display: none;
+    }
+}
